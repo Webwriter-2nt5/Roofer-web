@@ -1,0 +1,16 @@
+
+> roofing-website@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+✓ Ready in 517ms
+
+○ Compiling / ...
+ GET / 200 in 5.6s (next.js: 4.8s, application-code: 784ms)
+ GET /services 200 in 578ms (next.js: 501ms, application-code: 76ms)
+ GET /gallery 200 in 565ms (next.js: 483ms, application-code: 83ms)
+ GET /about 200 in 612ms (next.js: 528ms, application-code: 85ms)
+ GET /contact 200 in 568ms (next.js: 505ms, application-code: 63ms)
+[?25h
